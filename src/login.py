@@ -1,8 +1,12 @@
 def login(username, password):
+    if not username or not password:
+        return "Username and password are required"
+
     if username == "admin" and password == "admin123":
         return "Login Successful"
+
     return "Invalid Credentials"
 
 
-if __name__ == "__main__":
-    print(login("admin", "admin123"))
+def logout():
+    return "User Logged Out"
