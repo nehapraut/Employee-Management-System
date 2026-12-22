@@ -20,3 +20,7 @@ using GitHub branches and Pull Requests.
 - Git
 - GitHub
 - Python
+
+## Project Status
+
+Stable version maintained in main branch.
