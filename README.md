@@ -23,4 +23,4 @@ using GitHub branches and Pull Requests.
 
 ## Project Status
 
-Stable version maintained in main branch.
+Stable project with integrated login and dashboard features.
