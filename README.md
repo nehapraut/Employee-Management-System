@@ -20,3 +20,7 @@ using GitHub branches and Pull Requests.
 - Git
 - GitHub
 - Python
+
+## Project Status
+
+Development version with login and dashboard features.
