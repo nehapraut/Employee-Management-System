@@ -22,3 +22,9 @@ def add_employee(emp_id, name, department):
         "department": department
     })
     return "Employee Added Successfully"
+
+def search_employee(name):
+    for employee in employees:
+        if employee["name"].lower() == name.lower():
+            return employee
+    return "Employee Not Found"
