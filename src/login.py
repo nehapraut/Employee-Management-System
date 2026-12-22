@@ -10,3 +10,6 @@ def login(username, password):
 
 def logout():
     return "User Logged Out"
+
+def reset_password():
+    return "Password reset request submitted"
